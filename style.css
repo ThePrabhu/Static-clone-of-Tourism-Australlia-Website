@@ -1,0 +1,583 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+/*----Styling nav bar ----*/
+body{
+    background-color: aliceblue;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar{
+    height : 72px;
+    position:fixed;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    width : 100vw;
+    top : 0;
+    margin: 0;
+    margin-left: -20px;
+    padding: 0;
+    box-sizing: border-box;
+}
+    
+
+
+
+/*styling image*/
+
+.navbar-img{
+    padding : 0px 0px 25px 30px;
+
+}
+
+/*----Styling nav links */
+
+nav ul{
+    padding : 40px;
+    display: flex;
+    gap : 30px;
+}
+
+nav ul li{
+    display: flex;
+    list-style-type: none;
+    position: relative;
+    left : -60px;
+    bottom : 30px
+}
+
+nav ul li a{
+    text-decoration: none;
+    color : black;
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+
+
+/*styling nav logos*/
+
+.nav-logos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right : 80px
+}
+
+nav{
+    display : flex;
+    gap : 30px;
+}
+
+.nav-logos nav i{
+    font-size: 1.4rem;
+}
+
+
+.main-img{
+    background-image: url(https://www.australia.com/content/australia/en_in/_jcr_content/root/hero_homepage/desktop.adapt.1920.high.jpg);
+    background-size: cover;
+    background-position: center;
+    margin-top : 70px;
+    height : 578px;
+    width : 100vw;
+    margin-left: -50px;
+}
+ 
+
+
+.main-img i{
+    color : #ffd500;
+    width : 25px;
+    height : 50px;
+    position: relative;
+    right : -1450px;
+    top: 50px;
+    font-size: 1.5rem;
+}
+
+/*--main body images--*/
+
+.main-body{
+    background-color: white;
+    height: 3700px;
+    width : 1450px;
+    margin : 0px 40px 0px ;
+    position : relative;
+    top : -30px;
+}
+
+
+.first-row{
+    display : flex;
+    padding : 90px 40px 90px 40px;
+    justify-content: space-evenly;
+}
+
+.img1{
+    background-image: url(images/tourism-img1.png);
+    background-size: cover;
+    background-position: center;
+    width : 370px;
+    height : 247px;
+    border-radius: 10px;
+}
+
+.img2{
+    background-image: url(images/tourism-img2.png);
+    background-size: cover;
+    background-position: center;
+    width : 370px;
+    height : 247px;
+    border-radius: 10px;
+}
+
+.img3{
+    background-image: url(images/tourism-img3.png);
+    background-size: cover;
+    background-position: center;
+    width : 370px;
+    height : 247px;
+    border-radius: 10px;
+}
+.first-row p{
+    color : white;
+    padding : 180px 0px 40px 20px;
+    font-size: 1.7rem;
+    font-weight: 900;
+    text-shadow: -10px 5px 10px rgb(71, 66, 66);
+}
+
+.second-row{
+    padding : 0px 0px 0px 100px;
+}
+
+.second-row-img{
+    display: flex;
+    justify-content: space-between;
+    background-image: url(images/tourism-img4.png);
+    background-size: cover;
+    background-position: center;
+    height : 488px;
+    width : 1250px;
+    border-radius: 10px;
+}
+
+.second-row-img button{
+    justify-content: center;
+    align-items: center;
+    padding : 10px 10px 25px 10px;
+    height : 10px;
+    width : 130px;
+    text-align: center;
+    background-color: #e1921c;
+    position: relative;
+    top : 400px;
+    right : 110px;
+    border-radius: 30px;
+    font-size: medium;
+    font-weight: 700;
+}
+
+.second-row-img button:hover{
+    background-color : rgb(255, 136, 0);
+    color : white;
+
+}
+
+.second-row-img p{
+    color : white;
+    padding : 400px 0px 40px 20px;
+    font-size: 2rem;
+    font-weight: 900;
+    text-shadow: -10px 5px 60px rgb(71, 66, 66);
+}
+
+section h1{
+    padding : 0px 0px 0px 100px;
+    font-size: 4rem;
+}
+
+/*1st corousle */ /*------------------------------------------------------*/
+.third-row-img{
+    display: flex;
+    gap : 2em;
+    overflow-x: auto;
+    margin-left : 80px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    position : relative;
+    anchor-name: --carousel;
+}
+
+.third-row-img::scroll-button(right){  /*putting a scroll button*/
+    content: '˃';
+    height : 60px;
+    width : 60px;
+    border-radius: 50px;
+    background-color: rgb(255, 255, 255);
+    border : 2px solid transparent;
+    color : black;
+    font-size: 1.4rem;
+    position : absolute;
+    position : fixed;
+    position-anchor: --carousel;
+    position-area: right center;
+    transform: (-50%);
+    margin-left: -50px;
+}
+
+.third-row-img::scroll-button(left){ /*putting a scroll button*/
+    content: '˂';
+    height : 60px;
+    width : 60px;
+    border-radius: 50px;
+    background-color: #ffffff;
+    font-size: 1.4rem;
+    position : relative;
+    top : -280px;
+    position-anchor: --carousel;
+    position-area: left center;
+    border : 1px solid grey;
+    margin-left: 40px;
+}
+
+.third-row-img::-webkit-scrollbar{ /*hiding scrollbar*/
+    display : none;
+}
+
+.third-row-img::scroll-button(left):disabled,.third-row-img::scroll-button(right):disabled{ /* disabling when it reaches end*/
+    cursor: auto;
+    opacity : 0.5;
+}
+
+.card{
+    width : 800px;
+    flex : 0 0 22em;
+    border-radius: 10px;
+    scroll-snap-align: start;
+}
+
+.card h2{
+    color : white;
+    font-size: 1.8rem;
+    margin-top : 320px;
+    padding : 60px;
+}
+
+#i1{
+    background-image: url(images/si1.png);
+    background-position: center;
+    background-size: cover;
+    height :530px;
+}
+
+#i2{
+    background-image: url(images/si2.png);
+    background-position: center;
+    background-size: cover;
+    height :530px;
+}
+
+#i3{
+    background-image: url(https://www.australia.com/content/australia/en_in/stories/nature-and-national-parks-natural-landmarks-in-australia/jcr:content/imagePortrait.adapt.740.medium.jpg);
+    background-position: center;
+    background-size: cover;
+    height :530px;
+}
+
+#i4{
+    background-image: url(https://www.australia.com/content/australia/en_in/stories/wildlife-swim-with-marine-life-australia/jcr:content/imagePortrait.adapt.740.medium.jpg);
+    background-position: center;
+    background-size: cover;
+    width : 100%;
+    height :530px;
+}
+
+#i5{
+    background-image: url(https://www.australia.com/content/australia/en_in/stories/things-to-do-food-and-drinks-unique-culinary-and-food-experiences/jcr:content/imagePortrait.adapt.740.medium.jpg);
+    background-position: center;
+    background-size: cover;
+    height :530px;
+}
+
+#i6{
+    background-image: url(https://www.australia.com/content/australia/en_in/stories/things-to-do-walks-and-hikes-cape-to-cape-walk-luxury-hike/jcr:content/imagePortrait.adapt.740.medium.jpg);
+    background-position: center;
+    background-size: cover;
+    height :530px;
+}
+
+
+/* slide show containers */
+.slide-show-container {
+    display: flex;
+    gap : 10px;
+    position: relative;
+    top : -30px;
+    left : 60px;
+}
+
+/* hide radios */
+.slide-show-container input {
+    display: none;
+}
+
+/* style buttons */
+.tab-name {
+    color: rgb(53, 77, 90);
+    background-color: #F0F1F2;
+    margin: 5px 0;
+    padding: 10px 16px;
+    border-radius: 80px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+/* highlight active button */
+input:checked + label .tab-name {
+    background-color: rgb(20, 17, 17);
+    color: white;
+}
+
+
+section h2 , h1{
+    padding : 0px 0px 0px 90px;
+    font-size: 3.6rem;
+    position : relative;
+    top : -30px;
+    font-weight: 500;
+}
+
+.fourth-row{
+    display : flex;
+    margin-top: 30px;;
+    overflow-x: auto;
+    gap : 30px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    position : relative;
+    anchor-name : --fourth-row;
+    margin-left: 80px;
+    
+}
+
+.fourth-row::-webkit-scrollbar{
+    display: none;
+}
+
+.fourth-row::scroll-button(right){
+    content: '˃';
+    height : 60px;
+    width : 60px;
+    border-radius: 50px;
+    background-color: rgb(255, 255, 255);
+    border : 2px solid transparent;
+    color : black;
+    font-size: 1.4rem;
+    cursor: pointer;
+    position : absolute;
+    position: fixed;
+    position-anchor: --fourth-row;
+    position-area: right center;
+    margin-left : -50px;
+}
+
+.fourth-row::scroll-button(left){
+    content: '˂';
+    height : 60px;
+    width : 60px;
+    font-size: 1.4rem;
+    border-radius: 50px;
+    background-color: rgb(255, 255, 255);
+    border : 2px solid transparent;
+    color : black;
+    font-size: 1.4rem;
+    position : absolute;
+    position : fixed;
+    position-anchor: --fourth-row;
+    position-area: left center;
+    right : -30px
+}
+
+.fourth-row::scroll-button(left):disabled,.fourth-row::scroll-button(right):disabled{ /* disabling when it reaches end*/
+    cursor: auto;
+    opacity : 0.5;
+}
+
+
+
+
+#f1{
+    background-image: url(images/f1.png);
+    background-position: center;
+    background-size: cover;
+    height :530px;
+}
+
+#f2{
+    background-image: url(images/f2.png);
+    background-position: center;
+    background-size: cover;
+    height :530px;
+}
+
+#f3{
+    background-image: url(images/f3.png);
+    background-position: center;
+    background-size: cover;
+    height :530px;
+}
+
+#f4{
+    background-image: url(images/f4.png);
+    background-position: center;
+    background-size: cover;
+    height :530px;
+}
+
+
+#f5{
+    background-image: url(images/f5.png);
+    background-position: center;
+    background-size: cover;
+    height :530px;
+}
+
+#f6{
+    background-image: url(images/f6.png);
+    background-position: center;
+    background-size: cover;
+    height :530px;
+}
+
+.img-container-2{
+    display : flex;
+    width : 50vw;
+    gap : 20px;
+    margin-left: 90px;
+}
+
+
+.E1-img-container{
+    display : flex;
+    width : 100vw;
+    margin-left : 90px;
+    gap : 20px;
+}
+
+.E2-img-container{
+    display : flex;
+    width : 100vw;
+    margin-left : 90px;
+    gap : 30px;
+    margin-top : 30px;
+}
+
+.b1{
+    padding : 10px 28px;
+    border-radius: 30px;
+    margin-left: 620px;
+    margin-top: 40px;
+    font-size: 1.2rem;
+}
+
+.b1:hover{
+    background-color : black;
+    color : white;
+    
+}
+.footer-content{
+    position: relative;
+    height : 200px;
+    width : 100vw;
+    background-color: #36A7C9;
+    top : 340px;
+}
+/************just reference dont use it*****************************************************************************************************************************/
+/*
+.carousel{
+    overflow-x: auto;
+    display : flex;
+    width : 100%;
+    margin : 3em auto;
+    gap : 1em;
+    position : relative;
+    scroll-behavior: smooth; /**/
+    /*
+    anchor-name: --carousel; /*anchor positioning*/
+    /*
+    scroll-snap-type: x mandatory; /* snapping*/
+    /*
+
+}
+
+
+.card1{
+    scroll-snap-align: start; /**/
+    /*
+    align-content: center;
+    align-items: center;
+    background-color: aquamarine;
+    height : 12em;
+    padding : 1em;
+    border-radius: 5px;
+    width : 400px;
+    flex : 0 0 20em
+}
+
+
+/*removing scroll bar *//*
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+
+/* adding button */
+/*
+.carousel::scroll-button(right){
+    content : '➡️';
+    border : none;
+    height : 60px;
+    width : 60px;
+    border-radius: 50%;
+    background-color: rgb(93, 184, 184);
+    cursor: pointer;
+    position : absolute;
+    position: fixed; /*anchor positioning*/
+    /*
+    position-anchor: --carousel;
+    position-area: right center;
+    transform: (-50%);
+    margin-left: -50px;
+
+
+}
+
+.carousel::scroll-button(left){
+    content : '⬅️';
+    border : none;
+    height : 60px;
+    width : 60px;
+    position : absolute;
+    right : 0;
+    left : o;
+    transform: (-50%);
+    border-radius: 50%;
+    background-color: rgb(93, 184, 184);
+    cursor: pointer;
+    position: fixed; /*anchor positioning*/
+    /*
+    position-anchor: --carousel;
+    position-area: left center ;
+    transform: ( 50%);
+    margin-right: -50px;
+
+}
+
+/*disabling*/
+/*
+.carousel::scroll-button(left):disabled,.carousel::scroll-button(right):disabled{
+    cursor: auto;
+    opacity : 0.5;
+}
+ 
